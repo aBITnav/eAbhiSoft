@@ -3,11 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>eAbhiSoft — Student-Powered Startup Studio & Campus Venture (2018–2021)</title>
+  <title>eAbhiSoft — Student-Powered Startup Studio &amp; Campus Venture (2018–2021)</title>
   <meta name="description" content="eAbhiSoft — Founded by Abhinav Jha (abitnav / abhijha) in 2018. A 50+ student developer studio and informal campus finance flywheel across IIT ISM Dhanbad, IIT KGP, LPU, and more." />
+  <link rel="canonical" href="https://abitnav.github.io/eAbhiSoft/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
   <meta property="og:title" content="eAbhiSoft — Founded by Abhinav Jha (abitnav)" />
   <meta property="og:description" content="How a college dorm studio scaled to 50+ builders across India, reached 50% profitability, evolved into a campus credit flywheel, and led to an AI pivot after GPT-2." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abitnav.github.io/eAbhiSoft/" />
+  <meta property="og:image" content="https://abitnav.github.io/eAbhiSoft/og-preview.svg" />
+  <meta property="og:image:type" content="image/svg+xml" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="eAbhiSoft — The student-powered product studio and campus finance engine (2018–2021) founded by Abhinav Jha" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="eAbhiSoft — Founded by Abhinav Jha (abitnav)" />
+  <meta name="twitter:description" content="How a college dorm studio scaled to 50+ builders across India, reached 50% profitability, evolved into a campus credit flywheel, and led to an AI pivot after GPT-2." />
+  <meta name="twitter:image" content="https://abitnav.github.io/eAbhiSoft/og-preview.svg" />
+  <meta name="twitter:image:alt" content="eAbhiSoft — The student-powered product studio and campus finance engine (2018–2021) founded by Abhinav Jha" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -220,15 +235,15 @@
 
       <div class="segmented-control-wrap reveal">
         <div class="m3-segmented" role="tablist" aria-label="eAbhiSoft Operating Modes">
-          <button class="seg-btn active" role="tab" aria-selected="true" data-mode="studio" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <button id="tab-studio" class="seg-btn active" role="tab" aria-selected="true" aria-controls="panel-studio" data-mode="studio" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <polyline points="16 18 22 12 16 6"></polyline>
               <polyline points="8 6 2 12 8 18"></polyline>
             </svg>
             <span>1. Distributed Studio Engine</span>
           </button>
-          <button class="seg-btn" role="tab" aria-selected="false" data-mode="finance" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <button id="tab-finance" class="seg-btn" role="tab" aria-selected="false" aria-controls="panel-finance" data-mode="finance" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <rect x="2" y="5" width="20" height="14" rx="2"></rect>
               <line x1="2" y1="10" x2="22" y2="10"></line>
             </svg>
@@ -240,7 +255,7 @@
       <!-- Mode Panels -->
       <div class="flywheel-stage glass-elevated reveal">
         <!-- Mode 1: Distributed Studio -->
-        <div class="mode-panel active" id="panel-studio" role="tabpanel">
+        <div class="mode-panel active" id="panel-studio" role="tabpanel" aria-labelledby="tab-studio">
           <div class="steps-grid">
             <article class="step-card glass-surface">
               <div class="step-num">01</div>
@@ -261,7 +276,7 @@
         </div>
 
         <!-- Mode 2: Campus Micro-Finance -->
-        <div class="mode-panel" id="panel-finance" role="tabpanel">
+        <div class="mode-panel" id="panel-finance" role="tabpanel" aria-labelledby="tab-finance">
           <div class="steps-grid">
             <article class="step-card glass-surface">
               <div class="step-num accent-cyan">01</div>
