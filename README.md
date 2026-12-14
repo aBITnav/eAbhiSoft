@@ -10,7 +10,7 @@ Live Landing Page: **https://abitnav.github.io/eAbhiSoft/**
 - **50+ Student Builder Network:** Scaled to 50+ student developers and creators across **IIT (ISM) Dhanbad**, **IIT Kharagpur**, **IIT Kanpur**, **IIT Delhi**, **LPU**, and **Chandigarh University**.
 - **Featured Builds:** Creator & website-to-app builds (including the [BB Ki Vines Android App](https://github.com/aBITnav/BB)), rapid startup clones, and functional MVPs for early founders.
 - **Campus Micro-Finance Flywheel:** Evolved into a trust-based student credit model where peers could receive upfront funds and repay by delivering upcoming client projects — running at **~50% profitability**.
-- **The GPT-2 Pivot:** Stepped away from eAbhiSoft after discovering **GPT-2** to go deep into large language models and distributed systems — joining **Instabase** for NLP/ML and later **Google Cloud** (databases, immutable storage, and AI).
+- **The 2020 Technical Pivot (GPT-2 & COVID-19):** Recognizing as early as **2020** how **GPT-2** and pretrained transformer language models — alongside the structural shift of **COVID-19** — would disrupt traditional content and boilerplate software agency work, I intentionally began offboarding eAbhiSoft in 2020 and onboarded at **Instabase** to work hands-on with production language models, NLP pipelines, and distributed ML systems, later joining **Google Cloud** (immutable storage, Cloud SQL data protection, and AI-assisted cloud infrastructure).
 
 ## Design & Tech
 
