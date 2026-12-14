@@ -12,6 +12,15 @@ Live Landing Page: **https://abitnav.github.io/eAbhiSoft/**
 - **Campus Micro-Finance Flywheel:** Evolved into a trust-based student credit model where peers could receive upfront funds and repay by delivering upcoming client projects — running at **~50% profitability**.
 - **The 2020 Technical Pivot (GPT-2 & COVID-19):** Recognizing as early as **2020** how **GPT-2** and pretrained transformer language models — alongside the structural shift of **COVID-19** — would disrupt traditional content and boilerplate software agency work, I intentionally began offboarding eAbhiSoft in 2020 and onboarded at **Instabase** to work hands-on with production language models, NLP pipelines, and distributed ML systems, later joining **Google Cloud** (immutable storage, Cloud SQL data protection, and AI-assisted cloud infrastructure).
 
+## Live Open-Source Studios & Agentic UI Assets
+
+Linked directly from the eAbhiSoft website's **Live Assets** section (each with Drag & Drop Canvases, 4-format export, and `llms.txt` / `catalog.json` feeds):
+
+- **Loading Studio (1,040 Loaders):** https://abitnav.github.io/Loading/ ([llms.txt](https://abitnav.github.io/Loading/llms.txt) · [catalog.json](https://abitnav.github.io/Loading/catalog.json))
+- **ADD Studio (1,000 Animated Dropdowns):** https://abitnav.github.io/ADD/ ([llms.txt](https://abitnav.github.io/ADD/llms.txt) · [catalog.json](https://abitnav.github.io/ADD/catalog.json))
+- **Flip Studio (1,000 3D Flip Cards):** https://abitnav.github.io/flip/ ([llms.txt](https://abitnav.github.io/flip/llms.txt) · [catalog.json](https://abitnav.github.io/flip/catalog.json))
+- **SciCalc Studio (Engineering Calculator + 27 Famous Graphs):** https://abitnav.github.io/scientificCalculator/ ([llms.txt](https://abitnav.github.io/scientificCalculator/llms.txt) · [catalog.json](https://abitnav.github.io/scientificCalculator/catalog.json))
+
 ## Design & Tech
 
 - Material Design 3 surfaces, rounded elevation tokens, and segmented controls
