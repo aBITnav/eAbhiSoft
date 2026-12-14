@@ -1,0 +1,27 @@
+# macOS & Windows OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment & logs
+.env
+.env.*
+*.log
+
+# Optional tooling / build caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+coverage/

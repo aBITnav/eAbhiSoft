@@ -8,13 +8,24 @@
 
   // 1. Initialize Theme (saved preference -> system preference -> dark default)
   const savedTheme = localStorage.getItem('eabhisoft-theme');
-  const initialTheme = savedTheme || 'dark';
+  const systemPrefersLight =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-color-scheme: light)').matches;
+  const initialTheme =
+    savedTheme === 'light' || savedTheme === 'dark'
+      ? savedTheme
+      : systemPrefersLight
+        ? 'light'
+        : 'dark';
   applyTheme(initialTheme);
 
   function applyTheme(theme) {
     root.setAttribute('data-theme', theme);
     if (themeLabel) {
       themeLabel.textContent = theme === 'dark' ? 'Dark' : 'Light';
+    }
+    if (toggleBtn) {
+      toggleBtn.setAttribute('aria-pressed', String(theme === 'light'));
     }
   }
 
@@ -47,9 +58,13 @@
     });
   });
 
-  // 3. Smooth Scroll Reveal via IntersectionObserver
+  // 3. Smooth Scroll Reveal via IntersectionObserver (respecting reduced motion)
   const revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
+  const prefersReducedMotion =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!prefersReducedMotion && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {

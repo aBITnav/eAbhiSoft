@@ -274,6 +274,34 @@ a {
   background: var(--tonal-bg);
 }
 
+.nav-links a:focus {
+  outline: none;
+}
+
+.nav-links a:focus-visible {
+  color: var(--text-primary);
+  background: var(--tonal-bg);
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.brand:focus-visible,
+.theme-toggle:focus-visible,
+.seg-btn:focus-visible,
+.btn-filled:focus-visible,
+.btn-outlined:focus-visible,
+.btn-tonal:focus-visible,
+.bento-link:focus-visible,
+.site-footer a:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -1218,5 +1246,50 @@ a {
 
   .node-chip {
     margin-left: 0;
+  }
+}
+
+/* ---------- Reduced Motion Accessibility ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .orb {
+    animation: none;
+  }
+
+  .mode-panel {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  body,
+  .orb,
+  .glass-surface,
+  .glass-elevated,
+  .nav-links a,
+  .theme-toggle,
+  .btn-filled,
+  .btn-outlined,
+  .btn-tonal,
+  .seg-btn {
+    transition: none;
+  }
+
+  .btn-filled:hover,
+  .btn-outlined:hover,
+  .btn-tonal:hover,
+  .kpi-card:hover,
+  .step-card:hover,
+  .campus-pill:hover,
+  .bento-card:hover,
+  .theme-toggle:active {
+    transform: none;
   }
 }
