@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eAbhiSoft — Student-Powered Startup Studio & Campus Venture (2018–2021)</title>
+  <meta name="description" content="eAbhiSoft — Founded by Abhinav Jha (abitnav / abhijha) in 2018. A 50+ student developer studio and informal campus finance flywheel across IIT ISM Dhanbad, IIT KGP, LPU, and more." />
+  <meta property="og:title" content="eAbhiSoft — Founded by Abhinav Jha (abitnav)" />
+  <meta property="og:description" content="How a college dorm studio scaled to 50+ builders across India, reached 50% profitability, evolved into a campus credit flywheel, and led to an AI pivot after GPT-2." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Glassmorphism Background Mesh -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Floating Material 3 Glass Navigation -->
+  <header class="nav-wrapper">
+    <nav class="glass-nav" aria-label="Primary Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="10" fill="url(#brandGrad)" />
+            <path d="M9 17.5C9 13.5 11.8 10.5 16 10.5C20.2 10.5 23 13.2 23 16.5H13.2C13.6 18.6 15.1 19.8 17.3 19.8C18.9 19.8 20.1 19.3 21.1 18.4L22.6 20.5C21.2 21.8 19.2 22.5 16.9 22.5C12.1 22.5 9 19.9 9 17.5Z" fill="white" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1" />
+                <stop offset="1" stop-color="#06B6D4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">eAbhiSoft</span>
+        <span class="brand-pill">2018 – 2021</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#flywheel">How It Worked</a>
+        <a href="#network">50+ Network</a>
+        <a href="#shipped">What We Built</a>
+        <a href="#story">The GPT-2 Pivot</a>
+      </div>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark and light mode" title="Switch Dark / Light Mode">
+          <span class="theme-icon icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="theme-label" id="themeLabel">Dark</span>
+        </button>
+        <a href="https://github.com/aBITnav" target="_blank" rel="noopener noreferrer" class="btn-tonal">
+          @aBITnav
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-chip">
+            <span class="pulse-dot"></span>
+            <span>Sole-Founder College Startup · Archive &amp; Story</span>
+          </div>
+
+          <h1 class="hero-title">
+            The student-powered <span class="gradient-text">product studio</span> &amp; campus finance engine.
+          </h1>
+
+          <p class="hero-subtitle">
+            Founded in <strong>2018</strong> by <strong>Abhinav Jha</strong> (<code>abitnav</code>), <strong>eAbhiSoft</strong> started as one college student writing articles, websites, apps, and pitch decks for early startups — and grew into a <strong>50+ student developer network</strong> across India with <strong>50% profitability</strong> before pivoting into LLMs after discovering <strong>GPT-2</strong>.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#flywheel" class="btn-filled">
+              <span>Explore the Business Model</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#story" class="btn-outlined">
+              <span>Why I Left for GPT-2 &amp; AI</span>
+            </a>
+          </div>
+
+          <!-- Material 3 KPI Strip -->
+          <div class="kpi-strip">
+            <div class="kpi-card glass-surface">
+              <span class="kpi-value" data-count="50" data-suffix="+">50+</span>
+              <span class="kpi-label">Student Builders at Peak</span>
+            </div>
+            <div class="kpi-card glass-surface">
+              <span class="kpi-value" data-count="50" data-suffix="%">50%</span>
+              <span class="kpi-label">Operating Profitability</span>
+            </div>
+            <div class="kpi-card glass-surface">
+              <span class="kpi-value" data-count="2018" data-suffix="">2018</span>
+              <span class="kpi-label">Founded Solo in College</span>
+            </div>
+            <div class="kpi-card glass-surface">
+              <span class="kpi-value">6+</span>
+              <span class="kpi-label">Top Indian Campuses</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Hero Card (Glassmorphic Venture Blueprint) -->
+        <div class="hero-visual">
+          <div class="blueprint-card glass-elevated">
+            <div class="blueprint-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="blueprint-tag">eAbhiSoft // Venture Architecture</span>
+            </div>
+
+            <div class="blueprint-diagram">
+              <!-- Top Node: Startups -->
+              <div class="node-card node-startups">
+                <div class="node-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="node-title">Early-Stage Startups</div>
+                  <div class="node-sub">Contracts for MVPs, apps, clones, decks &amp; articles</div>
+                </div>
+                <span class="node-chip chip-indigo">~50% Market Cost</span>
+              </div>
+
+              <!-- Animated Flow Connectors -->
+              <div class="flow-bridge" aria-hidden="true">
+                <div class="flow-line">
+                  <span class="flow-badge">Contracts &amp; Scope</span>
+                </div>
+              </div>
+
+              <!-- Middle Hub: eAbhiSoft -->
+              <div class="node-card node-hub">
+                <div class="node-icon hub-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="4"/>
+                    <path d="M9 9h6v6H9z"/>
+                    <path d="M9 1v2M15 1v2M9 21v2M15 21v2M1 9h2M1 15h2M21 9h2M21 15h2"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="node-title">eAbhiSoft Core (Sole Founder)</div>
+                  <div class="node-sub">Client trust · Project distribution · Campus micro-credit</div>
+                </div>
+                <span class="node-chip chip-cyan">50% Margin</span>
+              </div>
+
+              <div class="flow-bridge" aria-hidden="true">
+                <div class="flow-line">
+                  <span class="flow-badge">Tasks + Upfront Credit</span>
+                </div>
+              </div>
+
+              <!-- Bottom Node: Student Network -->
+              <div class="node-card node-talent">
+                <div class="node-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="node-title">50+ Student Builders</div>
+                  <div class="node-sub">IIT ISM · IIT KGP · IITK · IITD · LPU · CU</div>
+                </div>
+                <span class="node-chip chip-emerald">Real Shipped Work</span>
+              </div>
+            </div>
+
+            <div class="blueprint-footer">
+              <div class="mini-stat">
+                <span class="mini-dot dot-green"></span>
+                <span>Shipped: BB Ki Vines App, Startup Prototypes &amp; Web-to-App</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE DUAL-ENGINE FLYWHEEL -->
+    <section id="flywheel" class="section container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Dual Business Model</span>
+        <h2 class="section-title">Half Software Studio. Half Campus Bank.</h2>
+        <p class="section-desc">
+          eAbhiSoft wasn't just a freelancing agency — it evolved into an informal student liquidity and work-distribution flywheel that solved two problems at once. Toggle between the two engines below.
+        </p>
+      </div>
+
+      <div class="segmented-control-wrap reveal">
+        <div class="m3-segmented" role="tablist" aria-label="eAbhiSoft Operating Modes">
+          <button class="seg-btn active" role="tab" aria-selected="true" data-mode="studio" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span>1. Distributed Studio Engine</span>
+          </button>
+          <button class="seg-btn" role="tab" aria-selected="false" data-mode="finance" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+              <line x1="2" y1="10" x2="22" y2="10"></line>
+            </svg>
+            <span>2. Campus Micro-Finance Engine</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mode Panels -->
+      <div class="flywheel-stage glass-elevated reveal">
+        <!-- Mode 1: Distributed Studio -->
+        <div class="mode-panel active" id="panel-studio" role="tabpanel">
+          <div class="steps-grid">
+            <article class="step-card glass-surface">
+              <div class="step-num">01</div>
+              <h3>Win Client Contracts Under One Roof</h3>
+              <p>Early-stage founders needed fast prototypes, websites, apps, slides, and articles without paying agency overhead. Abhinav closed contracts under eAbhiSoft's name and owned quality end-to-end.</p>
+            </article>
+            <article class="step-card glass-surface">
+              <div class="step-num">02</div>
+              <h3>Decompose &amp; Match to College Talent</h3>
+              <p>Each contract was broken into clear milestones — frontend, backend, Android/web-to-app, pitch slides, or technical writing — and delegated to trusted friends and juniors across campuses.</p>
+            </article>
+            <article class="step-card glass-surface">
+              <div class="step-num">03</div>
+              <h3>Ship Fast at 50% Profitability</h3>
+              <p>Startups paid a fraction of traditional agency pricing to validate ideas quickly, students earned real money &amp; portfolio projects, and eAbhiSoft ran at ~50% profitability.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Mode 2: Campus Micro-Finance -->
+        <div class="mode-panel" id="panel-finance" role="tabpanel">
+          <div class="steps-grid">
+            <article class="step-card glass-surface">
+              <div class="step-num accent-cyan">01</div>
+              <h3>Immediate Liquidity for Students</h3>
+              <p>In college, students frequently needed cash upfront for expenses, hardware, or emergencies before freelancing payouts arrived. They came directly to eAbhiSoft for quick, trust-based advances.</p>
+            </article>
+            <article class="step-card glass-surface">
+              <div class="step-num accent-cyan">02</div>
+              <h3>Skill-Backed Repayment (Zero Friction)</h3>
+              <p>Instead of traditional interest or collateral, repayment was backed by future delivery: students settled their advance by building upcoming client websites, apps, clones, or articles.</p>
+            </article>
+            <article class="step-card glass-surface">
+              <div class="step-num accent-cyan">03</div>
+              <h3>Guaranteed Supply &amp; Loyal Network</h3>
+              <p>The credit model created deep loyalty and guaranteed developer availability when urgent startup deadlines hit — turning a solo dorm hustle into a self-reinforcing campus economy.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAN-INDIA 50+ STUDENT NETWORK VISUAL -->
+    <section id="network" class="section container">
+      <div class="network-layout">
+        <div class="network-copy reveal">
+          <span class="section-eyebrow">Pan-India Talent Graph</span>
+          <h2 class="section-title">50+ Builders Across India's Engineering Campuses</h2>
+          <p class="section-desc">
+            What began with friends at <strong>IIT (ISM) Dhanbad</strong> expanded organically through word-of-mouth into a distributed network of over 50 college developers, designers, and writers across major campuses.
+          </p>
+
+          <div class="campus-chips">
+            <div class="campus-pill glass-surface featured-campus">
+              <span class="campus-dot"></span>
+              <div>
+                <strong>IIT (ISM) Dhanbad</strong>
+                <span>HQ &amp; Founding Core</span>
+              </div>
+            </div>
+            <div class="campus-pill glass-surface">
+              <span class="campus-dot"></span>
+              <div>
+                <strong>IIT Kharagpur</strong>
+                <span>Engineering &amp; Prototyping</span>
+              </div>
+            </div>
+            <div class="campus-pill glass-surface">
+              <span class="campus-dot"></span>
+              <div>
+                <strong>IIT Kanpur &amp; IIT Delhi</strong>
+                <span>Systems &amp; Web Builds</span>
+              </div>
+            </div>
+            <div class="campus-pill glass-surface">
+              <span class="campus-dot"></span>
+              <div>
+                <strong>LPU &amp; Chandigarh Univ.</strong>
+                <span>App, UI &amp; Content Scale</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual SVG Topology Graph -->
+        <div class="network-visual glass-elevated reveal" aria-label="Visual topology of the eAbhiSoft student developer network">
+          <svg class="topology-svg" viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#6366F1" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="linkGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#6366F1" stop-opacity="0.7" />
+                <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.7" />
+              </linearGradient>
+            </defs>
+
+            <!-- Soft glow behind central hub -->
+            <circle cx="260" cy="190" r="110" fill="url(#hubGlow)" />
+
+            <!-- Orbit Rings -->
+            <circle cx="260" cy="190" r="82" class="orbit-ring" />
+            <circle cx="260" cy="190" r="148" class="orbit-ring orbit-dashed" />
+
+            <!-- Connection Lines -->
+            <g class="network-edges" stroke="url(#linkGrad)" stroke-width="2">
+              <line x1="260" y1="190" x2="115" y2="82" />
+              <line x1="260" y1="190" x2="408" y2="86" />
+              <line x1="260" y1="190" x2="442" y2="218" />
+              <line x1="260" y1="190" x2="364" y2="318" />
+              <line x1="260" y1="190" x2="146" y2="312" />
+              <line x1="260" y1="190" x2="78" y2="210" />
+            </g>
+
+            <!-- Satellite Nodes -->
+            <g class="sat-node">
+              <circle cx="115" cy="82" r="26" class="sat-circle" />
+              <text x="115" y="79" text-anchor="middle" class="sat-title">IIT ISM</text>
+              <text x="115" y="93" text-anchor="middle" class="sat-sub">Dhanbad</text>
+            </g>
+
+            <g class="sat-node">
+              <circle cx="408" cy="86" r="26" class="sat-circle" />
+              <text x="408" y="83" text-anchor="middle" class="sat-title">IIT KGP</text>
+              <text x="408" y="97" text-anchor="middle" class="sat-sub">Builders</text>
+            </g>
+
+            <g class="sat-node">
+              <circle cx="442" cy="218" r="24" class="sat-circle" />
+              <text x="442" y="215" text-anchor="middle" class="sat-title">IITK</text>
+              <text x="442" y="229" text-anchor="middle" class="sat-sub">Devs</text>
+            </g>
+
+            <g class="sat-node">
+              <circle cx="364" cy="318" r="24" class="sat-circle" />
+              <text x="364" y="315" text-anchor="middle" class="sat-title">IITD</text>
+              <text x="364" y="329" text-anchor="middle" class="sat-sub">Devs</text>
+            </g>
+
+            <g class="sat-node">
+              <circle cx="146" cy="312" r="25" class="sat-circle" />
+              <text x="146" y="309" text-anchor="middle" class="sat-title">LPU</text>
+              <text x="146" y="323" text-anchor="middle" class="sat-sub">Apps/Web</text>
+            </g>
+
+            <g class="sat-node">
+              <circle cx="78" cy="210" r="24" class="sat-circle" />
+              <text x="78" y="207" text-anchor="middle" class="sat-title">CU+</text>
+              <text x="78" y="221" text-anchor="middle" class="sat-sub">Creators</text>
+            </g>
+
+            <!-- Center Hub -->
+            <g class="center-hub">
+              <circle cx="260" cy="190" r="46" class="hub-circle" />
+              <text x="260" y="185" text-anchor="middle" class="hub-title">eAbhiSoft</text>
+              <text x="260" y="202" text-anchor="middle" class="hub-sub">50+ Peak Network</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO GRID: WHAT WE BUILT & SHIPPED -->
+    <section id="shipped" class="section container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Portfolio &amp; Capabilities</span>
+        <h2 class="section-title">What eAbhiSoft Built for Early Startups</h2>
+        <p class="section-desc">
+          From website-to-app builds and popular creator apps to rapid startup clones, investor decks, and technical articles — built to help founders go from idea to demo in days.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Featured Large Card: BB Ki Vines & Web-to-App -->
+        <article class="bento-card bento-wide glass-elevated reveal">
+          <div class="bento-top">
+            <span class="bento-badge badge-indigo">Featured Build · Mobile</span>
+            <a href="https://github.com/aBITnav/BB" target="_blank" rel="noopener noreferrer" class="bento-link">
+              View Repo ↗
+            </a>
+          </div>
+          <h3>BB Ki Vines Android App &amp; Website-to-App Builds</h3>
+          <p>
+            One of our signature workflows was turning web experiences and creator ecosystems into fast native Android apps — including building the <strong>BB Ki Vines Android app</strong> and multiple website-to-app conversions for clients looking to reach mobile-first Indian audiences quickly.
+          </p>
+          <div class="tag-row">
+            <span>Android / Java</span>
+            <span>Website-to-App</span>
+            <span>Creator Media</span>
+            <span>Rapid Turnaround</span>
+          </div>
+        </article>
+
+        <!-- Card 2: Rapid Prototypes & Clones -->
+        <article class="bento-card glass-surface reveal">
+          <div class="bento-icon icon-cyan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <h3>Startup Prototypes &amp; Product Clones</h3>
+          <p>
+            Built functional clones and interactive MVPs so early-stage founders could demo real products to first customers and investors before raising a seed round.
+          </p>
+          <div class="tag-row">
+            <span>MVPs</span>
+            <span>App Clones</span>
+            <span>Zero-to-One</span>
+          </div>
+        </article>
+
+        <!-- Card 3: Websites & Full-Stack -->
+        <article class="bento-card glass-surface reveal">
+          <div class="bento-icon icon-purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3>Websites &amp; Full-Stack Apps</h3>
+          <p>
+            Designed and shipped responsive company websites, landing pages, admin dashboards, and backend APIs at roughly half of standard market agency rates.
+          </p>
+          <div class="tag-row">
+            <span>HTML/CSS/JS</span>
+            <span>React / Node</span>
+            <span>Python / Django</span>
+          </div>
+        </article>
+
+        <!-- Card 4: Pitch Decks & Slides -->
+        <article class="bento-card glass-surface reveal">
+          <div class="bento-icon icon-amber">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+              <path d="M12 16v4M8 20h8M7 10h4M7 13h2"></path>
+            </svg>
+          </div>
+          <h3>Investor Pitch Decks &amp; Slides</h3>
+          <p>
+            Crafted visual storytelling decks, product walkthrough slides, and go-to-market narratives to help college &amp; early startups pitch clearly.
+          </p>
+          <div class="tag-row">
+            <span>Pitch Decks</span>
+            <span>Product Storytelling</span>
+          </div>
+        </article>
+
+        <!-- Card 5: Articles, Content & SEO -->
+        <article class="bento-card glass-surface reveal">
+          <div class="bento-icon icon-emerald">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <h3>Technical Articles &amp; SEO Content</h3>
+          <p>
+            Started eAbhiSoft by writing articles and SEO content — scaling into a full content arm for startups needing technical blogs and product copy.
+          </p>
+          <div class="tag-row">
+            <span>Technical Writing</span>
+            <span>SEO</span>
+            <span>Growth Copy</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TIMELINE & THE GPT-2 PIVOT STORY -->
+    <section id="story" class="section container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">The Journey &amp; Why I Walked Away</span>
+        <h2 class="section-title">From 50% Profitability to the LLM Frontier</h2>
+        <p class="section-desc">
+          Walking away from a profitable college business wasn't easy — until seeing early generative models like <strong>GPT-2</strong> made it clear where the next decade of computing was heading.
+        </p>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline-item glass-surface">
+          <div class="timeline-year">2018</div>
+          <div class="timeline-body">
+            <h3>Sole Founder Launch</h3>
+            <p>Started eAbhiSoft solo in college — writing articles, designing startup slides, and building websites &amp; mobile apps (including website-to-app prototypes like the BB Ki Vines app).</p>
+          </div>
+        </div>
+
+        <div class="timeline-item glass-surface">
+          <div class="timeline-year">2019</div>
+          <div class="timeline-body">
+            <h3>Scaling to 50+ Builders Across India</h3>
+            <p>Shifted from solo execution to contract orchestration — winning projects directly and distributing tasks across 50+ friends and juniors at IIT ISM Dhanbad, IIT KGP, IITK, IITD, LPU, and CU.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item glass-surface">
+          <div class="timeline-year">2020</div>
+          <div class="timeline-body">
+            <h3>The Campus Credit Flywheel &amp; 50% Profitability</h3>
+            <p>Evolved into an informal student bank: advancing money when peers needed funds and letting them settle balances by shipping upcoming startup projects — sustaining ~50% profitability.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-pivot glass-elevated">
+          <div class="timeline-year pivot-year">2021+</div>
+          <div class="timeline-body">
+            <span class="pivot-pill">The Inflection Point</span>
+            <h3>Discovering GPT-2 → Instabase → Google Cloud</h3>
+            <p>
+              After learning about <strong>GPT-2</strong> and realizing how deeply <strong>large language models</strong> would transform software engineering, I decided to wind down eAbhiSoft and go all-in on AI &amp; distributed systems. I joined <strong>Instabase</strong> to work on NLP and ML for document understanding at scale, and later joined <strong>Google Cloud</strong> — where I now build <strong>immutable storage, managed database data protection, and cloud + AI systems</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER FOOTER CTA -->
+    <section class="section container">
+      <div class="founder-banner glass-elevated reveal">
+        <div class="founder-info">
+          <span class="section-eyebrow">Built &amp; Founded By</span>
+          <h2>Abhinav Jha <span class="handle-muted">(abitnav · abhijha)</span></h2>
+          <p>
+            Software Engineer @ <strong>Google Cloud</strong> (Mountain View, CA) · Databases, Immutable Storage &amp; AI · Ex-Instabase · IIT (ISM) Dhanbad (Master's at 20).
+          </p>
+        </div>
+        <div class="founder-actions">
+          <a href="https://github.com/aBITnav" target="_blank" rel="noopener noreferrer" class="btn-filled">
+            GitHub (@aBITnav)
+          </a>
+          <a href="https://www.linkedin.com/in/abitnav/" target="_blank" rel="noopener noreferrer" class="btn-outlined">
+            LinkedIn Profile
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>eAbhiSoft (2018–2021) · Archived Venture Showcase by <a href="https://github.com/aBITnav" target="_blank" rel="noopener noreferrer">Abhinav Jha (aBITnav)</a></p>
+    <p class="footer-note">Crafted with Material Design 3 &amp; Glassmorphism · Dark &amp; Light Mode</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
