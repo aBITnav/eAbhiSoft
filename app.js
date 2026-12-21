@@ -1,5 +1,12 @@
-// eAbhiSoft Landing Page Interactions
-// Theme switcher (Dark / Light), Material 3 Segmented Control, and Scroll Reveal
+/*
+ * Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+ * Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+ * SPDX-License-Identifier: LicenseRef-EASL-1.0
+ * https://abitnav.github.io/eAbhiSoft/license.html
+ */
+
+// eAbhiSoft Landing Page & License Portal Interactions
+// Theme switcher (Dark / Light), M3 Segmented Control, Artifact Filter, Copy Snippets, and Scroll Reveal
 
 (() => {
   const root = document.documentElement;
@@ -58,7 +65,52 @@
     });
   });
 
-  // 3. Smooth Scroll Reveal via IntersectionObserver (respecting reduced motion)
+  // 3. Artifact Category Filter Chips
+  const filterChips = document.querySelectorAll('.filter-chip');
+  const artifactCards = document.querySelectorAll('#artifactsGrid .asset-card');
+
+  filterChips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const filter = chip.dataset.filter;
+      filterChips.forEach((c) => c.classList.toggle('active', c === chip));
+      artifactCards.forEach((card) => {
+        const show = filter === 'all' || card.dataset.category === filter;
+        card.classList.toggle('is-hidden', !show);
+        if (show) card.classList.add('visible');
+      });
+    });
+  });
+
+  // 4. Copy-to-Clipboard Snippets (License & Header Blocks)
+  document.querySelectorAll('.copy-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const targetId = btn.dataset.copyTarget;
+      const el = targetId ? document.getElementById(targetId) : null;
+      if (!el) return;
+      const text = el.textContent.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'Copied!';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = orig;
+        btn.classList.remove('copied');
+      }, 1600);
+    });
+  });
+
+  // 5. Smooth Scroll Reveal via IntersectionObserver (respecting reduced motion)
   const revealEls = document.querySelectorAll('.reveal');
   const prefersReducedMotion =
     typeof window.matchMedia === 'function' &&
@@ -74,7 +126,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.1, rootMargin: '0px 0px -24px 0px' }
     );
     revealEls.forEach((el) => observer.observe(el));
   } else {

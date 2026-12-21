@@ -1,3 +1,10 @@
+/*
+ * Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+ * Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+ * SPDX-License-Identifier: LicenseRef-EASL-1.0
+ * https://abitnav.github.io/eAbhiSoft/license.html
+ */
+
 /* ==========================================================================
    eAbhiSoft — Material Design 3 + Glassmorphism Stylesheet (Dark & Light)
    ========================================================================== */
@@ -1361,6 +1368,9 @@ button:focus:not(:focus-visible) {
 
   .bento-grid,
   .assets-grid,
+  .artifacts-grid,
+  .license-grid,
+  .perm-cards-row,
   .steps-grid {
     grid-template-columns: 1fr;
   }
@@ -1453,5 +1463,326 @@ button:focus:not(:focus-visible) {
   .asset-cta:hover,
   .theme-toggle:active {
     transform: none;
+  }
+}
+
+/* ==========================================================================
+   eAbhiSoft Artifact Catalog, Filter Bar & EASL-1.0 License Portal
+   ========================================================================== */
+
+.pill-group {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.pill-amber { background: rgba(245, 158, 11, 0.16); color: #fbbf24; }
+[data-theme="light"] .pill-amber { color: #b45309; }
+
+.icon-amber {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+}
+
+[data-theme="light"] .icon-amber {
+  color: #b45309;
+}
+
+.license-mini-pill {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--tonal-bg);
+  color: var(--tonal-text);
+  border: 1px solid var(--tonal-border);
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.filter-chip {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--glass-border-strong);
+  background: var(--glass-bg);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: transform var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.filter-chip:hover {
+  color: var(--text-primary);
+  border-color: var(--accent-primary);
+  transform: translateY(-1px);
+}
+
+.filter-chip.active {
+  background: linear-gradient(135deg, #6366f1 0%, #0ea5e9 100%);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+}
+
+.artifacts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.artifacts-grid .asset-card.is-hidden {
+  display: none;
+}
+
+/* License Section & Portal */
+.license-hero {
+  padding: 48px 0 18px;
+  max-width: 860px;
+}
+
+.license-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.license-card {
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.license-card h3 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.license-copy {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.license-copy strong {
+  color: var(--text-primary);
+}
+
+.license-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.spdx-pill {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--tonal-bg);
+  color: var(--tonal-text);
+  border: 1px solid var(--tonal-border);
+}
+
+.perm-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.perm-cards-row {
+  gap: 20px;
+}
+
+.perm-col ul,
+.perm-cards-row ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.perm-col li::before,
+.perm-cards-row li::before {
+  content: "• ";
+  color: var(--accent-primary);
+  font-weight: 700;
+}
+
+.perm-head {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  display: inline-block;
+}
+
+.perm-ok { background: rgba(16, 185, 129, 0.16); color: #34d399; }
+.perm-cond { background: rgba(245, 158, 11, 0.16); color: #fbbf24; }
+.perm-no { background: rgba(244, 63, 94, 0.16); color: #fb7185; }
+[data-theme="light"] .perm-ok { color: #047857; }
+[data-theme="light"] .perm-cond { color: #b45309; }
+[data-theme="light"] .perm-no { color: #be123c; }
+
+.snippet-block {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--glass-border);
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.snippet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--glass-border);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.copy-btn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--tonal-border);
+  background: var(--tonal-bg);
+  color: var(--tonal-text);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.copy-btn:hover {
+  background: var(--accent-primary);
+  color: #ffffff;
+  border-color: var(--accent-primary);
+}
+
+.copy-btn.copied {
+  background: #10b981;
+  color: #052e16;
+  border-color: #10b981;
+}
+
+.snippet-block pre {
+  padding: 14px;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.snippet-block pre code {
+  background: transparent;
+  padding: 0;
+  color: var(--text-primary);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.snippets-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ip-note {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin-top: auto;
+}
+
+.ip-note strong {
+  color: var(--text-primary);
+}
+
+.registry-wrap {
+  border-radius: var(--radius-lg);
+  padding: 10px 18px;
+  overflow-x: auto;
+}
+
+.registry-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.registry-table th,
+.registry-table td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.registry-table th {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.registry-table tr:last-child td {
+  border-bottom: none;
+}
+
+.registry-table a {
+  color: var(--accent-secondary);
+  font-weight: 600;
+}
+
+.registry-table a:hover {
+  text-decoration: underline;
+}
+
+.license-reader {
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  overflow-x: auto;
+}
+
+.license-reader pre {
+  margin: 0;
+}
+
+.license-reader pre code {
+  background: transparent;
+  padding: 0;
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 720px) {
+  .perm-columns {
+    grid-template-columns: 1fr;
   }
 }
