@@ -48,75 +48,75 @@
     <path d="M13.5 26.25C13.5 20.25 17.7 15.75 24 15.75C30.3 15.75 34.5 19.8 34.5 24.75H19.8C20.4 27.9 22.65 29.7 25.95 29.7C28.35 29.7 30.15 28.95 31.65 27.6L33.9 30.75C31.8 32.7 28.8 33.75 25.35 33.75C18.15 33.75 13.5 29.85 13.5 26.25Z" fill="#FFFFFF" />
     <text x="64" y="32" fill="#F1F5F9" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">eAbhiSoft</text>
     <rect x="218" y="8" width="112" height="32" rx="16" fill="#6366F1" fill-opacity="0.2" stroke="#818CF8" stroke-opacity="0.4" />
-    <text x="274" y="29" text-anchor="middle" fill="#C7D2FE" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="600">2018 – 2021</text>
+    <text x="274" y="29" text-anchor="middle" fill="#C7D2FE" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="600">EST. 2018</text>
   </g>
 
   <!-- Eyebrow Pill -->
   <g transform="translate(92, 162)">
-    <rect width="376" height="34" rx="17" fill="#6366F1" fill-opacity="0.16" stroke="#818CF8" stroke-opacity="0.32" />
+    <rect width="452" height="34" rx="17" fill="#6366F1" fill-opacity="0.16" stroke="#818CF8" stroke-opacity="0.32" />
     <circle cx="22" cy="17" r="5" fill="#10B981" />
-    <text x="38" y="22" fill="#C7D2FE" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Sole-Founder College Startup · Archive &amp; Story</text>
+    <text x="38" y="22" fill="#C7D2FE" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Software Engineering · EdTech Media · Games &amp; R&amp;D</text>
   </g>
 
   <!-- Left Column Headline & Copy -->
-  <text x="92" y="256" fill="#F1F5F9" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">The student-powered</text>
-  <text x="92" y="312" fill="url(#headlineGrad)" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">product studio &amp; campus</text>
-  <text x="92" y="368" fill="#F1F5F9" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">finance engine.</text>
+  <text x="92" y="256" fill="#F1F5F9" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">Engineering software,</text>
+  <text x="92" y="312" fill="url(#headlineGrad)" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">EdTech video lectures</text>
+  <text x="92" y="368" fill="#F1F5F9" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">&amp; interactive labs.</text>
 
-  <text x="92" y="416" fill="#94A3B8" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="500">Founded by Abhinav Jha (aBITnav) · Scaled across IITs &amp; LPU · 2020 GPT-2 Pivot</text>
+  <text x="92" y="416" fill="#94A3B8" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="500">Kaysons &amp; EdTech Partners · Air Games 3D · Physics &amp; AI Labs · EASL-1.0</text>
 
   <!-- KPI Strip -->
   <g transform="translate(92, 456)">
     <rect x="0" y="0" width="144" height="86" rx="18" fill="#11192C" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.12" />
-    <text x="18" y="38" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">50+</text>
-    <text x="18" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Student Builders</text>
+    <text x="18" y="38" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">6</text>
+    <text x="18" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Core Divisions</text>
 
     <rect x="160" y="0" width="144" height="86" rx="18" fill="#11192C" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.12" />
-    <text x="178" y="38" fill="#22D3EE" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">50%</text>
-    <text x="178" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Profitability</text>
+    <text x="178" y="38" fill="#22D3EE" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">50+</text>
+    <text x="178" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Network Talent</text>
 
     <rect x="320" y="0" width="144" height="86" rx="18" fill="#11192C" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.12" />
-    <text x="338" y="38" fill="#818CF8" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">2018</text>
-    <text x="338" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Founded Solo</text>
+    <text x="338" y="38" fill="#818CF8" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">13</text>
+    <text x="338" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Products &amp; Labs</text>
 
     <rect x="480" y="0" width="144" height="86" rx="18" fill="#11192C" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.12" />
-    <text x="498" y="38" fill="#34D399" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">6+</text>
-    <text x="498" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Top Campuses</text>
+    <text x="498" y="38" fill="#34D399" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800">~50%</text>
+    <text x="498" y="64" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Operating Margin</text>
   </g>
 
-  <!-- Right Column Venture Blueprint Card -->
+  <!-- Right Column Organization Card -->
   <g transform="translate(766, 98)">
     <rect width="342" height="444" rx="24" fill="#0F172A" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.16" />
     <circle cx="24" cy="24" r="5" fill="#F87171" />
     <circle cx="42" cy="24" r="5" fill="#FBBF24" />
     <circle cx="60" cy="24" r="5" fill="#34D399" />
-    <text x="318" y="28" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="12">Venture Blueprint</text>
+    <text x="318" y="28" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="12">Organization</text>
     <line x1="0" y1="48" x2="342" y2="48" stroke="#FFFFFF" stroke-opacity="0.1" />
 
     <!-- Node 1 -->
     <rect x="20" y="72" width="302" height="82" rx="16" fill="#162039" stroke="#FFFFFF" stroke-opacity="0.12" />
-    <text x="38" y="104" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Early-Stage Startups</text>
-    <text x="38" y="128" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">MVPs, apps, clones &amp; decks</text>
-    <rect x="218" y="88" width="90" height="24" rx="12" fill="#6366F1" fill-opacity="0.2" />
-    <text x="263" y="104" text-anchor="middle" fill="#818CF8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">~50% Cost</text>
+    <text x="38" y="104" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">EdTech &amp; Engineering</text>
+    <text x="38" y="128" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Kaysons lectures, apps &amp; APIs</text>
+    <rect x="220" y="88" width="88" height="24" rx="12" fill="#6366F1" fill-opacity="0.2" />
+    <text x="264" y="104" text-anchor="middle" fill="#818CF8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">Services</text>
 
     <line x1="171" y1="154" x2="171" y2="188" stroke="#6366F1" stroke-width="2" />
 
     <!-- Node 2 -->
     <rect x="20" y="188" width="302" height="86" rx="16" fill="#182442" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.5" />
-    <text x="38" y="222" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">eAbhiSoft Core</text>
-    <text x="38" y="246" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Studio + Campus Micro-Credit</text>
+    <text x="38" y="222" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">eAbhiSoft HQ</text>
+    <text x="38" y="246" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Copyright © 2018–2026</text>
     <rect x="220" y="206" width="88" height="24" rx="12" fill="#06B6D4" fill-opacity="0.2" />
-    <text x="264" y="222" text-anchor="middle" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">50% Margin</text>
+    <text x="264" y="222" text-anchor="middle" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">EASL-1.0</text>
 
     <line x1="171" y1="274" x2="171" y2="308" stroke="#06B6D4" stroke-width="2" />
 
     <!-- Node 3 -->
     <rect x="20" y="308" width="302" height="82" rx="16" fill="#162039" stroke="#FFFFFF" stroke-opacity="0.12" />
-    <text x="38" y="340" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">50+ Student Builders</text>
-    <text x="38" y="364" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">IIT ISM · KGP · IITK · IITD · LPU</text>
+    <text x="38" y="340" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Games &amp; R&amp;D Labs</text>
+    <text x="38" y="364" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Air Games · Physics · Cosmos · AI</text>
     <rect x="218" y="324" width="90" height="24" rx="12" fill="#10B981" fill-opacity="0.2" />
-    <text x="263" y="340" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">Shipped</text>
+    <text x="263" y="340" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">13 Live</text>
 
     <text x="24" y="422" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">abitnav.github.io/eAbhiSoft</text>
   </g>
